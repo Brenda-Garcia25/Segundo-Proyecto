@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ALI-CONTROL | Registro</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0c0c0c;
+      color: #f1f1f1;
+    }
+    .hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .main-box {
+      background-color: #1e1e1e;
+      padding: 40px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0, 204, 136, 0.2);
+      width: 360px;
+      position: relative;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #00cc88;
+    }
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .input-field {
+      background-color: #2a2a2a;
+      border: 1px solid #00cc88;
+      border-radius: 5px;
+      padding: 12px;
+      font-size: 15px;
+      color: #fff;
+    }
+    .input-field:focus {
+      outline: none;
+      border-color: #00ffaa;
+      box-shadow: 0 0 6px #00ffaa;
+    }
+    .password-container {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .password-container input {
+      width: 100%;
+    }
+    .toggle-password {
+      position: absolute;
+      right: 10px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #00cc88;
+      font-size: 16px;
+    }
+    .submit-btn {
+      background-color: #00cc88;
+      color: #fff;
+      font-weight: bold;
+      font-size: 16px;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .submit-btn:hover {
+      background-color: #00b377;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="main-box">
+      <h2>Registro de Usuario</h2>
+      <form method="POST" action="../backend/register.php" class="input-group">
+        <input type="text" class="input-field" name="nombre_usuario" placeholder="Nombre de usuario" required>
+        <input type="email" class="input-field" name="correo" placeholder="Correo electrónico" required>
+        
+        <div class="password-container">
+          <input type="password" class="input-field" name="contrasena" id="password" placeholder="Contraseña" required>
+          <button type="button" class="toggle-password" onclick="togglePassword()">👁</button>
+        </div>
+        
+        <input type="submit" class="submit-btn" value="Registrarse">
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function togglePassword() {
+      const input = document.getElementById("password");
+      const button = document.querySelector(".toggle-password");
+      if (input.type === "password") {
+        input.type = "text";
+        button.textContent = "🙈";
+      } else {
+        input.type = "password";
+        button.textContent = "👁";
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Interfaces de Comunicación – ALI-CONTROL v1.0
+
+Este documento describe los canales de comunicación entre los distintos componentes del sistema ALI-CONTROL, incluyendo tecnologías, formatos de datos y medidas de seguridad requeridas.
+
+| Tipo de Comunicación      | Descripción / Uso                                                                                      | Protocolo / Estándar       | Formato / Mensajería                        | Requerimientos de Seguridad                                |
+|----------------------------|--------------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------------|-------------------------------------------------------------|
+| Correo electrónico (email) | Envío de notificaciones automáticas: alertas de caducidad, recuperación de contraseña, registro.       | SMTP, TLS                   | HTML, texto plano                            | Encriptación TLS, autenticación SMTP                        |
+| Navegadores web           | Acceso a la interfaz de usuario desde navegadores como Chrome, Edge, Firefox, Opera (Windows 10/11).  | HTTP/HTTPS                  | HTML5, CSS3, JavaScript                      | HTTPS obligatorio, cookies seguras                          |
+| Red interna / externa     | Comunicación entre frontend y backend y sincronización de datos en red local o internet.              | HTTP/HTTPS, TCP/IP          | JSON (REST API), AJAX                        | HTTPS, autenticación por token                              |
+| Formularios electrónicos  | Entrada y envío de datos del usuario (registro, inventario, reportes, solicitudes).                   | HTTP/HTTPS                  | JSON, application/x-www-form-urlencoded      | Validación de datos, protección CSRF                        |
+| Notificaciones internas   | Mensajes instantáneos dentro de la interfaz (alertas visuales, confirmaciones, advertencias).         | WebSocket (futuro), JavaScript | JSON, texto plano                         | Acceso autenticado, sin exposición de datos sensibles       |
+| Exportación / Importación | Descarga y carga de datos en formatos estándar para interoperabilidad y respaldo.                    | HTTP/HTTPS                  | CSV, XLSX, PDF                               | Validación de archivos antes de procesamiento               |

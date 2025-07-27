@@ -1,0 +1,16 @@
+# Otros Requerimientos – ALI-CONTROL v1.0
+
+Este documento complementa los requerimientos funcionales y no funcionales, considerando aspectos legales, técnicos y de diseño para asegurar la calidad, continuidad y escalabilidad del sistema.
+
+| Código  | Categoría              | Descripción detallada                                                                                         | Criterio de aceptación / Métrica                                          | Prioridad |
+|---------|------------------------|----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------|-----------|
+| OR-01   | Base de datos          | El sistema debe utilizar SQLite como motor de base de datos local, con respaldo periódico y recuperación ante fallos. | Backups automáticos diarios y restauración exitosa.                       | Alta      |
+| OR-02   | Integridad referencial | Todas las relaciones entre tablas deben definirse con claves foráneas para garantizar consistencia de datos. | Integridad validada en pruebas de inserción y eliminación.                | Alta      |
+| OR-03   | Internacionalización   | El sistema debe permitir cambiar el idioma de la interfaz a español o inglés en futuras versiones.            | Cambio de idioma sin afectar funcionalidades existentes.                  | Media     |
+| OR-04   | Requisitos legales     | Cumplir la Ley de Protección de Datos Personales, incluyendo consentimiento informado y derechos ARCO.       | Consentimiento explícito y opción de eliminación de datos personales.     | Alta      |
+| OR-05   | Licenciamiento         | El software debe respetar las licencias de uso de librerías y herramientas de terceros utilizadas.            | Licencias documentadas en el manual técnico.                              | Alta      |
+| OR-06   | Reúso de componentes   | El sistema debe estar diseñado de forma modular para facilitar el reúso en otros proyectos.                   | Componentes desacoplados y documentados para reúso.                       | Media     |
+| OR-07   | Accesibilidad          | La interfaz debe cumplir con los estándares WCAG 2.1 nivel AA para usuarios con discapacidad visual.          | Pruebas de accesibilidad superadas.                                       | Media     |
+| OR-08   | Portabilidad           | El sistema debe poder migrarse a otros motores de base de datos sin cambios estructurales mayores.           | Scripts de migración y pruebas de compatibilidad exitosas.                | Media     |
+| OR-09   | Auditoría y trazabilidad | Las acciones críticas deben registrarse para auditoría con retención mínima de cinco años.                 | Logs exportables y almacenados conforme a la política de auditoría.       | Alta      |
+| OR-10   | Soporte y mantenimiento| El sistema debe contar con documentación técnica y manual de usuario actualizados.                           | Manuales actualizados disponibles en cada versión publicada.              | Alta      |
